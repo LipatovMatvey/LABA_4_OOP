@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../MainModuleTest/MainModuleTest.csproj" />
+  <Project Path="LABA_4_OOP.csproj" />
+</Solution>
