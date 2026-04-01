@@ -60,6 +60,8 @@
             btnShowInfo = new Button();
             groupBoxDisplay = new GroupBox();
             txtDisplayInfo = new TextBox();
+            groupBox1 = new GroupBox();
+            comboBox2 = new ComboBox();
             panel1.SuspendLayout();
             groupBoxObjects.SuspendLayout();
             groupBoxStatus.SuspendLayout();
@@ -69,6 +71,7 @@
             ((System.ComponentModel.ISupportInitialize)numericUpDown3).BeginInit();
             ((System.ComponentModel.ISupportInitialize)numericUpDown4).BeginInit();
             groupBoxDisplay.SuspendLayout();
+            groupBox1.SuspendLayout();
             SuspendLayout();
             // 
             // lblObjectCount
@@ -262,6 +265,7 @@
             comboBox1.Name = "comboBox1";
             comboBox1.Size = new Size(174, 30);
             comboBox1.TabIndex = 16;
+            comboBox1.SelectedIndexChanged += comboBox1_SelectedIndexChanged;
             // 
             // textBox1
             // 
@@ -271,6 +275,7 @@
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(202, 26);
             textBox1.TabIndex = 3;
+            textBox1.TextChanged += textBox1_TextChanged;
             // 
             // label4
             // 
@@ -289,6 +294,7 @@
             textBox2.Name = "textBox2";
             textBox2.Size = new Size(202, 26);
             textBox2.TabIndex = 6;
+            textBox2.TextChanged += textBox2_TextChanged;
             // 
             // label5
             // 
@@ -310,6 +316,7 @@
             numericUpDown1.Name = "numericUpDown1";
             numericUpDown1.Size = new Size(174, 26);
             numericUpDown1.TabIndex = 8;
+            numericUpDown1.ValueChanged += numericUpDown1_ValueChanged;
             // 
             // label6
             // 
@@ -331,6 +338,7 @@
             numericUpDown2.Name = "numericUpDown2";
             numericUpDown2.Size = new Size(174, 26);
             numericUpDown2.TabIndex = 10;
+            numericUpDown2.ValueChanged += numericUpDown2_ValueChanged;
             // 
             // label7
             // 
@@ -354,6 +362,7 @@
             numericUpDown3.Name = "numericUpDown3";
             numericUpDown3.Size = new Size(174, 26);
             numericUpDown3.TabIndex = 12;
+            numericUpDown3.ValueChanged += numericUpDown3_ValueChanged;
             // 
             // label8
             // 
@@ -377,6 +386,7 @@
             numericUpDown4.Name = "numericUpDown4";
             numericUpDown4.Size = new Size(174, 26);
             numericUpDown4.TabIndex = 14;
+            numericUpDown4.ValueChanged += numericUpDown4_ValueChanged;
             // 
             // label10
             // 
@@ -412,6 +422,7 @@
             btnClear.Size = new Size(128, 28);
             btnClear.TabIndex = 42;
             btnClear.Text = "Очистить";
+            btnClear.Click += btnClear_Click;
             // 
             // btnShowInfo
             // 
@@ -423,6 +434,7 @@
             btnShowInfo.Size = new Size(128, 28);
             btnShowInfo.TabIndex = 43;
             btnShowInfo.Text = "Показать данные";
+            btnShowInfo.Click += btnShowInfo_Click_1;
             // 
             // groupBoxDisplay
             // 
@@ -448,11 +460,36 @@
             txtDisplayInfo.Size = new Size(373, 260);
             txtDisplayInfo.TabIndex = 0;
             // 
+            // groupBox1
+            // 
+            groupBox1.Controls.Add(comboBox2);
+            groupBox1.Font = new Font("Trebuchet MS", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 204);
+            groupBox1.Location = new Point(425, 103);
+            groupBox1.Name = "groupBox1";
+            groupBox1.Size = new Size(226, 70);
+            groupBox1.TabIndex = 44;
+            groupBox1.TabStop = false;
+            groupBox1.Text = "Тип интернет-магазина";
+            // 
+            // comboBox2
+            // 
+            comboBox2.Anchor = AnchorStyles.None;
+            comboBox2.DropDownStyle = ComboBoxStyle.DropDownList;
+            comboBox2.Font = new Font("Trebuchet MS", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 204);
+            comboBox2.FormattingEnabled = true;
+            comboBox2.Items.AddRange(new object[] { "Крупный", "Маленький", "Премиум", "По умолчанию" });
+            comboBox2.Location = new Point(15, 28);
+            comboBox2.Name = "comboBox2";
+            comboBox2.Size = new Size(205, 30);
+            comboBox2.TabIndex = 1;
+            comboBox2.SelectedIndexChanged += comboBox2_SelectedIndexChanged;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1119, 642);
+            Controls.Add(groupBox1);
             Controls.Add(label10);
             Controls.Add(btnBack);
             Controls.Add(btnClear);
@@ -478,6 +515,7 @@
             ((System.ComponentModel.ISupportInitialize)numericUpDown4).EndInit();
             groupBoxDisplay.ResumeLayout(false);
             groupBoxDisplay.PerformLayout();
+            groupBox1.ResumeLayout(false);
             ResumeLayout(false);
             PerformLayout();
         }
@@ -516,5 +554,7 @@
         private Button btnShowInfo;
         private GroupBox groupBoxDisplay;
         private TextBox txtDisplayInfo;
+        private GroupBox groupBox1;
+        private ComboBox comboBox2;
     }
 }

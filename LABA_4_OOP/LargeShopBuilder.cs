@@ -93,7 +93,7 @@ namespace Laba3_oop
                     "ниже 1200.");
             if (purchaseCount < 1500 )
                 throw new ArgumentException("Кол-во покупок в день в крупном интернет-магазине должно " +
-                    "быть не менее 150.");
+                    "быть не менее 1500.");
 
             return new InternetShop(name, address, purchaseCount, productCount, averageCheck, 
                 rating, isActive);
