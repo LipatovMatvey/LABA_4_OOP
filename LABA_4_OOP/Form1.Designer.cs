@@ -117,9 +117,9 @@
             label1.ForeColor = SystemColors.ButtonFace;
             label1.Location = new Point(18, 3);
             label1.Name = "label1";
-            label1.Size = new Size(318, 72);
+            label1.Size = new Size(582, 72);
             label1.TabIndex = 0;
-            label1.Text = "Лабораторная работа №3\nСтуденты: Липатов М. Кузнецов Н.\r\nГруппа: 24ВП2";
+            label1.Text = "Лабораторная работа №3 Структурные паттерны Фасад (Facade)\r\nСтуденты: Липатов М. Кузнецов Н.\r\nГруппа: 24ВП2";
             // 
             // groupBoxObjects
             // 
